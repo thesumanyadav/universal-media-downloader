@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Universal Media Downloader — Video, Photo & MP3 from Any Link</title>
+<meta name="description" content="Download public videos, reels, stories and photos in high quality, or convert to MP3. YouTube, Facebook, Instagram, Snapchat and more in one tool.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="card">
+  <p class="badge">SUMAN YADAV DEV · OPEN SOURCE</p>
+  <h1>Universal Media Downloader</h1>
+  <p class="sub">Paste any public link — Facebook photo, reel, video or story · Instagram reel or story · Snapchat · YouTube video or Short — download in high quality or convert directly to MP3. Torrent/magnet links also supported.</p>
+  <label for="url">Media link</label>
+  <div class="row">
+    <input id="url" type="url" placeholder="https://www.youtube.com/watch?v=… or instagram.com/reel/… or magnet:?xt=…" autocomplete="off">
+    <button id="previewBtn" type="button">Preview</button>
+  </div>
+  <div id="preview" class="preview hidden">
+    <img id="thumb" alt="">
+    <div><h2 id="title"></h2><p id="meta"></p></div>
+  </div>
+  <div class="grid">
+    <div>
+      <label for="mode">Download as</label>
+      <select id="mode">
+        <option value="video">🎬 Video (MP4)</option>
+        <option value="mp3">🎵 MP3 audio</option>
+        <option value="photo">🖼️ Photo / original file</option>
+      </select>
+    </div>
+    <div>
+      <label for="quality">Video resolution</label>
+      <select id="quality">
+        <option value="best">Best available</option>
+        <option value="2160">2160p 4K</option>
+        <option value="1440">1440p 2K</option>
+        <option value="1080">1080p Full HD</option>
+        <option value="720">720p HD</option>
+        <option value="480">480p</option>
+        <option value="360">360p</option>
+        <option value="240">240p</option>
+        <option value="144">144p (smallest)</option>
+      </select>
+      <label for="audioQuality">Audio quality (MP3)</label>
+      <select id="audioQuality">
+        <option value="320">320 kbps — best</option>
+        <option value="256">256 kbps</option>
+        <option value="192">192 kbps</option>
+        <option value="128">128 kbps</option>
+        <option value="96">96 kbps</option>
+        <option value="64">64 kbps — smallest</option>
+      </select>
+    </div>
+  </div>
+  <button id="downloadBtn" class="primary" type="button">⬇ Download</button>
+  <p id="status" role="status"></p>
+  <section class="sites">
+    <h3>Works with public links from</h3>
+    <p>YouTube · Facebook · Instagram · Snapchat · TikTok · X · Vimeo · Reddit · Pinterest · SoundCloud · Torrent/magnet · and 1,000+ sites supported by yt-dlp</p>
+  </section>
+  <p class="legal">Live demo page. GitHub Pages cannot run Python backend. Run full tool: <code>docker run -p 5000:5000 ghcr.io/thesumanyadav/universal-media-downloader:latest</code> then <code>localhost:5000</code>.</p>
+  <p class="legal">Only download content you own or have permission to save. Private, DRM-protected, or login-walled content is not supported. Respect creators and each platform's terms.</p>
+</main>
+</body>
+</html>
